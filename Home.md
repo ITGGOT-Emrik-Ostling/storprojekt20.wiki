@@ -1,0 +1,1 @@
+2020-01-16: Idag har jag försökt komma på idé, forkat. Det som sen visade sig vara svårt var att byta git konto till detta då jag redan var inloggad med ett annat. Nästa gång ska jag börja planera hemsidan lite mer och försöka få klart projektplanen, förhoppningsvis hinner jag också börja programmera nästa gång.
