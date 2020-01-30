@@ -1,3 +1,5 @@
 2020-01-16: Idag har jag försökt komma på idé, forkat. Det som sen visade sig vara svårt var att byta git konto till detta då jag redan var inloggad med ett annat. Nästa gång ska jag börja planera hemsidan lite mer och försöka få klart projektplanen, förhoppningsvis hinner jag också börja programmera nästa gång.
 
 2020-01-23: Idag har jag gjort klart planering, men det finns lite mer att göra på den, routes är till exempel inte helt klart eftersom jag inte är inte helt säker på hur jag vill ha det. Inlogg och registrering är taget från förra projektet, men ändrat för att bättre passa restful routes. Nästa gång ska jag börja med själva huvuddelen på sidan, nämligen filhanteringen. Krypteringen är samma som innan vilket betyder att den sparar hashen i databasen och hashen i session och sen kollar den om man har rätt hash. Vet inte om det är bättre att spara lösenord eller hash i session.
+
+2020-01-30: Idag har jag i princip gjort klart login flödet, jag hade lite problem med att få till så att den märkte att man inte var inloggad och att allt blev korrekt. Tyvärr han jag inte börja med filhantering särskilt mycket utan det får det bli mer av nästa gång istället.
