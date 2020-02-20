@@ -5,3 +5,6 @@
 2020-01-30: Idag har jag i princip gjort klart login flödet, jag hade lite problem med att få till så att den märkte att man inte var inloggad och att allt blev korrekt. Tyvärr han jag inte börja med filhantering särskilt mycket utan det får det bli mer av nästa gång istället.
 
 2020-02-06: Idag har jag lagt till ett before block som kollar så att användaren är inloggad vid varje punkt, vilket gör så att man inte längre bara kan gå in på vilken sida som helst även om man har webbadressen. Jag har också lagt till ett filuppladdnings formulär. Nästa vecka vill jag göra klart filuppladdningsfunktionen, det som saknas där är att den fyller i relationstabellerna, sen vill jag också göra så att man kan se alla uppladdade filer och om jag hinner även redigera och ta bort befintliga filer.
+
+2020-02-20: Idag har jag flyttat över massa kod ifrån app.rb till model.rb vilket var jobbigt, men det verkar gå snabbare när man vänjer sig. Det tog nästan hela lektionen, så det förstörde lite för vad jag hade uppskattat att jag skulle hinna med den här lektionen. Nu fyller filuppladdningsprocessen iallafall i SQLn på rätt ställen inklusive relationstabbellerna. Nästa lektion ska jag även flytta över filuppladdningsprocessen till model.rb och förhoppningsvis också lägga till så att man kan redigera och ta bort filer.
+ 
