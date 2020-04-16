@@ -17,3 +17,5 @@
 2020-03-26: Idag kom jag lite kortare än jag hade hoppats på, jag hade massa problem med att ta bort kategorier. Men nu är det fullt möjligt att ta bort kategorier och eftersom jag har gjort det tunga arbetet så det blir lite lättare att lägga till och redigera kategorier nästa gång. När det kommer med att dela med andra användare är det i princip bara att använda samma som redigera kategori och liknande, en ny idé jag kom på är att ge olika användare olika rättigheter men det får vänta tills jag är klar med allt annat.
 
 2020-04-02: Idag höll jag på hela lektionen med att fixa en bugg som gjorde så att man kunde skriva in samma text flera gånger i databasen, tyvärr lyckades jag inte fixa buggen. Nästa gång ska vi börja med yardoc så jag får göra klart det jag tänkte göra förra veckan på lovet. Så planen nu är att fixa buggen (eller hitta en väg runt) och kunna lägga till kategorier och användare.
+
+2020-04-16: Idag hann jag inte med så mycket mer än att fixa yardoc tyvärr, men nu är det i alla fall helt klart. Har inte heller lyckats lösa den buggen jag fick förra veckan, så det är målet tills allt ska vara inlämnat nästa vecka.
