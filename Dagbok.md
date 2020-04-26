@@ -22,4 +22,4 @@
 
 2020-04-23: Idag har jag gjort så att man kan lägga till kategorier och är nästan klar med att lägga till och ta bort användare. Målet för de nästkommande dagarna är att göra klart den funktionen och kolla igenom hela applikationen efter buggar och liknande.
 
-2020-04-26: Idag har jag lämnat in projektet.
+2020-04-26: Idag har jag lämnat in projektet. Vilket krävde massa saker som inte var gjorde tidigare. Alla funktioner är komplett dokumenterade. Utökad admin funktionalitet så att admin kan se även privata filer. Generellt tagit bort massa buggar som var överallt i hela applikationen så nu borde det mesta fungera som tänkt. Min Gemfile är nu också komplett med alla gems som används så nu borde det räcka att bara installera de gemsen som är specifierade där för att applikationen ska fungera på vilken dator som helst. ER diagrammet är också uppdaterat till senaste versionen av databasen och nu tror jag det blev rätt.
