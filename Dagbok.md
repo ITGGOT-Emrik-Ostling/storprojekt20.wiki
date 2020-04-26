@@ -21,3 +21,5 @@
 2020-04-16: Idag hann jag inte med så mycket mer än att fixa yardoc tyvärr, men nu är det i alla fall helt klart. Har inte heller lyckats lösa den buggen jag fick förra veckan, så det är målet tills allt ska vara inlämnat nästa vecka.
 
 2020-04-23: Idag har jag gjort så att man kan lägga till kategorier och är nästan klar med att lägga till och ta bort användare. Målet för de nästkommande dagarna är att göra klart den funktionen och kolla igenom hela applikationen efter buggar och liknande.
+
+2020-04-26: Idag har jag lämnat in projektet.
